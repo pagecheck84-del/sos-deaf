@@ -32,9 +32,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          packages: |
-            platforms;android-35
-            build-tools;35.0.0
+          packages: 'platforms;android-35 build-tools;35.0.0'
       - name: Run unit tests and assemble debug APK
         run: gradle testDebugUnitTest assembleDebug --no-daemon
       - name: Upload debug APK
